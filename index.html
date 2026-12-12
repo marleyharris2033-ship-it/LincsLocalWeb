@@ -17,13 +17,15 @@
 <meta property="og:url" content="https://lincslocalweb.co.uk/">
 <meta property="og:title" content="Affordable websites for local businesses. Built before you pay.">
 <meta property="og:description" content="Websites, menus and promotional content for independent businesses across North East Lincolnshire. See a free preview first and only pay if you're happy.">
-<meta property="og:image" content="https://lincslocalweb.co.uk/assets/img/og-image.png">
+<meta property="og:image" content="https://lincslocalweb.co.uk/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Lincs Local Web: affordable websites for local businesses. Built before you pay.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/hero-coast.webp" media="(min-width:861px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/hero-coast-tall.webp" media="(max-width:860px)" fetchpriority="high">
 <link rel="stylesheet" href="css/styles.css">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
@@ -34,7 +36,7 @@
   "name": "Lincs Local Web",
   "url": "https://lincslocalweb.co.uk/",
   "logo": "https://lincslocalweb.co.uk/assets/img/apple-touch-icon.png",
-  "image": "https://lincslocalweb.co.uk/assets/img/og-image.png",
+  "image": "https://lincslocalweb.co.uk/assets/img/og-image.jpg",
   "description": "Websites, menus and promotional content for independent businesses in Immingham, Grimsby, Cleethorpes and North East Lincolnshire. Free preview first; only pay if you're happy.",
   "telephone": "+447359135752",
   "email": "hello@lincslocalweb.co.uk",
@@ -120,19 +122,6 @@
         <a class="btn outline" href="#pricing">See pricing</a>
       </div>
       <p class="area"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Based in Immingham, working across Grimsby, Cleethorpes and North East Lincolnshire.</p>
-    </div>
-    <div class="hero-demo" role="img" aria-label="Demo preview of a one-page website on a phone, for a made-up business called Harbour Plastering">
-      <span class="demo-flag">Demo, not a real business</span>
-      <div class="phone" aria-hidden="true"><div class="screen">
-        <div class="hp-top"><b>Harbour Plastering</b><small>Plastering and rendering, Grimsby</small>
-          <div class="hp-btns"><span>Call now</span><span>Get a quote</span></div></div>
-        <div class="hp-body">
-          <div class="hp-row"><span>Google reviews</span><span class="hp-stars">★★★★★</span></div>
-          <div class="hp-row"><span>Open today</span><span>8am to 5pm</span></div>
-          <div class="hp-row"><span>Areas</span><span>Grimsby, Cleethorpes</span></div>
-          <div class="hp-map">Map and directions</div>
-        </div>
-      </div></div>
     </div>
   </div>
 </section>
@@ -263,29 +252,7 @@
     <p class="demo-note reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-info"/></svg><span><strong>These are demonstration designs for made-up businesses,</strong> not customers. Your free preview will be made for your business.</span></p>
 
     <article class="example reveal">
-      <div class="shots" role="img" aria-label="Demo one-page website for a made-up business called Harbour Plastering, shown on a desktop browser and on a phone">
-        <div class="browser" aria-hidden="true">
-          <div class="bar"><i></i><i></i><i></i><span>harbour-plastering.example</span></div>
-          <div class="hp-wide">
-            <div class="hp-top"><b>Harbour Plastering</b><small>Plastering and rendering, Grimsby</small>
-              <div class="hp-btns"><span>Call now</span><span>Get a quote</span></div></div>
-            <div class="hp-body">
-              <div class="hp-row"><span>Google reviews</span><span class="hp-stars">★★★★★</span></div>
-              <div class="hp-row"><span>Open today</span><span>8am to 5pm</span></div>
-              <div class="hp-row"><span>Areas</span><span>Grimsby, Cleethorpes</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="phone" aria-hidden="true"><div class="screen">
-          <div class="hp-top"><b>Harbour Plastering</b><small>Plastering, Grimsby</small>
-            <div class="hp-btns"><span>Call now</span><span>Quote</span></div></div>
-          <div class="hp-body">
-            <div class="hp-row"><span>Reviews</span><span class="hp-stars">★★★★★</span></div>
-            <div class="hp-row"><span>Open</span><span>8am to 5pm</span></div>
-            <div class="hp-map">Map</div>
-          </div>
-        </div></div>
-      </div>
+      <div class="shots"><img src="assets/img/demo-website.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Demo website for a made-up business called Harbour Plastering, shown on a laptop and a phone"></div>
       <div>
         <span class="tag">Website demo · made-up business</span>
         <h3>A one-page site for a trade</h3>
@@ -299,21 +266,7 @@
     </article>
 
     <article class="example flip reveal">
-      <div class="shots single" role="img" aria-label="Demo menu design for a made-up café called Tide and Toast, with breakfast and drinks prices and a QR code">
-        <div class="browser" aria-hidden="true">
-          <div class="menu-demo">
-            <div class="m-head"><b>TIDE &amp; TOAST</b><small>Café · Demo menu</small></div>
-            <h4>Breakfast</h4>
-            <div class="m-item"><span>Full English</span><i></i><b>£7.50</b></div>
-            <div class="m-item"><span>Bacon bap</span><i></i><b>£3.80</b></div>
-            <div class="m-item"><span>Eggs on toast</span><i></i><b>£4.20</b></div>
-            <h4>Drinks</h4>
-            <div class="m-item"><span>Pot of tea</span><i></i><b>£2.00</b></div>
-            <div class="m-item"><span>Flat white</span><i></i><b>£2.90</b></div>
-            <div class="m-foot"><span class="qr"></span><span>Scan for the full menu on your phone</span></div>
-          </div>
-        </div>
-      </div>
+      <div class="shots"><img src="assets/img/demo-menu.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Demo printed menu for a made-up café called Tide and Toast, beside a phone showing the same menu and a QR code table stand"></div>
       <div>
         <span class="tag">Menu demo · made-up business</span>
         <h3>A menu that works on paper and on phones</h3>
@@ -327,14 +280,7 @@
     </article>
 
     <article class="example reveal">
-      <div class="shots single" role="img" aria-label="Demo promo pack for a made-up barber's reopening offer: one flyer and four matching social media posts">
-        <div class="browser" aria-hidden="true">
-          <div class="promo-demo">
-            <div class="flyer"><small>Demo flyer</small><b>Grand reopening</b><div class="pct">20% off</div><span>All cuts this week · Marsh Road Barbers</span></div>
-            <div class="posts"><div>We're back!</div><div>20% off this week</div><div>Walk-ins welcome</div><div>Open 9 till 6</div></div>
-          </div>
-        </div>
-      </div>
+      <div class="shots"><img src="assets/img/demo-promo.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Demo reopening flyer for a made-up barber called Marsh Road Barbers, with four matching social media posts"></div>
       <div>
         <span class="tag">Promo pack demo · made-up business</span>
         <h3>A flyer and four posts that match</h3>
