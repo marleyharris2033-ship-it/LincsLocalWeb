@@ -102,7 +102,7 @@
         .map(function (i) { return i.value; });
       var msg = form.elements.message.value.trim();
       var lines = [
-        'Hi Marley,',
+        'Hello,',
         '',
         "I'd like a free preview.",
         '',
