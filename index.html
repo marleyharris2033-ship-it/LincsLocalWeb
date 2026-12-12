@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lincs Local Web</title>
+<meta name="claude:search" content="A one-page website for a small local design business serving Immingham, Grimsby and Cleethorpes that makes websites, menus and promotional content. It explains the see-it-first offer, the simple pricing, how it works and how to get in touch. Teal and coral brand colours with a phone mock-up of a sample trade website.">
+<meta name="description" content="Websites, menus and promotional content for local businesses in Immingham, Grimsby and Cleethorpes. See it first, and only pay if you like it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--teal:#0e5a63;--teal2:#0a434a;--coral:#e4572e;--sand:#f4efe6;
+--bg:light-dark(#ffffff,#0b1e21);--ink:light-dark(#14262a,#e9f1f1);--soft:light-dark(#4a5d61,#a9bdbf);
+--panel:light-dark(#f4efe6,#122c30);--line:light-dark(#e2dbcf,#1f4045)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-weight:800;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,6vw,54px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header{position:sticky;top:0;z-index:5;background:var(--teal);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 19px Archivo,sans-serif}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-weight:600;font-size:15px}
+nav a{text-decoration:none;opacity:.9;padding:10px 0}
+nav a:hover{opacity:1;text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--coral);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:16px}
+.btn.ghost{background:transparent;border:2px solid currentColor}
+.btn:focus-visible,a:focus-visible{outline:3px solid #ffd2c4;outline-offset:3px}
+.hero{background:var(--teal);color:#fff;padding:48px 0 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end}
+.hero p{font-size:19px;color:#d6ebec}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 48px}
+.towns{font-size:15px;color:#bfe0e2;margin-top:-28px;margin-bottom:48px}
+.phone{justify-self:center;width:min(300px,80vw);background:#0a1416;border-radius:36px 36px 0 0;padding:14px 14px 0;box-shadow:0 -10px 40px rgba(0,0,0,.25)}
+.screen{background:#fff;color:#1b1b1b;border-radius:24px 24px 0 0;overflow:hidden;height:380px}
+.s-top{background:#2f3e46;color:#fff;padding:18px 16px 22px}
+.s-top b{font:800 20px Archivo,sans-serif;display:block}
+.s-top small{color:#cfd8dc}
+.s-btns{display:flex;gap:8px;margin-top:14px}
+.s-btns span{flex:1;text-align:center;background:var(--coral);border-radius:8px;padding:8px 0;font-size:13px;font-weight:600}
+.s-btns span+span{background:#fff;color:#2f3e46}
+.s-body{padding:14px 16px;font-size:13px}
+.s-row{display:flex;justify-content:space-between;border-bottom:1px solid #eee;padding:8px 0}
+.s-stars{color:#e0a400;letter-spacing:2px}
+.s-map{margin-top:12px;height:70px;border-radius:10px;background:repeating-linear-gradient(45deg,#dfe9ea 0 10px,#eef4f4 10px 20px);display:grid;place-items:center;color:#4a6b70;font-weight:600}
+.note{font-size:13px;color:var(--soft)}
+.hero .note{color:#a6cfd2;text-align:center;margin:8px 0 0}
+section{padding:72px 0}
+.alt{background:var(--panel)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+.step b{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--teal);color:#fff;font:800 20px Archivo,sans-serif;margin-bottom:12px}
+.price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:28px}
+.alt .card{background:var(--bg)}
+.big{font:800 52px/1 Archivo,sans-serif;color:var(--teal)}
+:root[data-theme=dark] .big{color:#7fd0d6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .big{color:#7fd0d6}}
+.big small{font-size:18px;color:var(--soft);font-weight:500}
+ul.tick{list-style:none;padding:0;margin:18px 0 0}
+ul.tick li{padding:6px 0 6px 30px;position:relative}
+ul.tick li::before{content:"";position:absolute;left:0;top:11px;width:16px;height:9px;border-left:3px solid var(--coral);border-bottom:3px solid var(--coral);transform:rotate(-45deg)}
+.promise{background:var(--coral);color:#fff;padding:40px 0}
+.promise .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.promise h2{margin:0;max-width:24ch}
+.promise .btn{background:#fff;color:var(--coral)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;min-height:32px}
+details p{margin:10px 0 0}
+.contact{background:var(--teal2);color:#fff}
+.contact .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.15);color:#fff}
+.contact dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 20px;margin:0;font-size:17px}
+.contact dt{color:#a6cfd2}.contact dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+footer{background:#071f22;color:#a6c3c5;font-size:14px;padding:28px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:820px){.hero .wrap,.two,.price{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}nav{display:none}section{padding:56px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top" aria-label="Lincs Local Web home">
+    <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#fff"/><path d="M32 10c-9.4 0-17 7.4-17 16.6C15 39 32 54 32 54s17-15 17-27.4C49 17.4 41.4 10 32 10z" fill="#e4572e"/><path d="M23 33V25l9-6 9 6v8z" fill="#fff"/><rect x="29" y="27" width="6" height="6" fill="#e4572e"/></svg>
+    Lincs Local Web
+  </a>
+  <nav><a href="#how">How it works</a><a href="#services">What I make</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>Websites, menus and promo, made before you pay a penny.</h1>
+    <p>For local trades, cafés, takeaways, shops and salons. I make a free preview of your website or menu first. If you like it, you buy it. If you don't, you owe nothing.</p>
+    <div class="cta"><a class="btn" href="#contact">Ask for your free preview</a><a class="btn ghost" href="#pricing">See prices</a></div>
+    <p class="towns">Based in Immingham, working across Grimsby, Cleethorpes and North East Lincolnshire.</p>
+  </div>
+  <div>
+    <div class="phone"><div class="screen">
+      <div class="s-top"><b>Harbour Plastering</b><small>Plastering and rendering, Grimsby</small>
+        <div class="s-btns"><span>Call now</span><span>Get a quote</span></div></div>
+      <div class="s-body">
+        <div class="s-row"><span>Google reviews</span><span class="s-stars">★★★★★</span></div>
+        <div class="s-row"><span>Open today</span><span>8am to 5pm</span></div>
+        <div class="s-row"><span>Areas</span><span>Grimsby, Cleethorpes</span></div>
+        <div class="s-map">Map and directions</div>
+      </div>
+    </div></div>
+    <p class="note">Example layout for a made-up business</p>
+  </div>
+</div></div>
+
+<section id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <p>No pushy sales and no long contracts. You see the finished thing first.</p>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>I make a preview</h3><p>Using what's already public about your business, I make a sample of your website, menu or flyer, so you can see exactly what you'd get.</p></div>
+    <div class="step"><b>2</b><h3>You have a look</h3><p>I show you the preview in person or send it to you. Tell me what to change and I'll change it. Not for you? No problem, and no charge.</p></div>
+    <div class="step"><b>3</b><h3>You get the finished thing</h3><p>Pay the price listed below. Websites go live on your own web address. Menus and promo come ready to print and post, with the files yours to keep.</p></div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <h2>What I make</h2>
+  <p>Everything a local business needs to look good and get found, from one person you can actually talk to.</p>
+  <div class="steps">
+    <div class="card"><h3>Websites</h3><p>A fast one-page site with your services, hours, reviews, map and a big call button. Linked to your Google profile so people find you.</p></div>
+    <div class="card"><h3>Menus</h3><p>Clear, good-looking menus for cafés, takeaways and pubs. Print-ready for the counter, plus an online version with a QR code for tables and windows.</p></div>
+    <div class="card"><h3>Promotional content</h3><p>Flyers, posters, offer graphics and ready-to-post social media images in your colours, for openings, deals, events and seasonal menus.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="pricing"><div class="wrap">
+  <h2>Simple prices</h2>
+  <p>Written down, with nothing hidden. Buy one thing or all of them.</p>
+  <div class="price">
+    <div class="card">
+      <h3>Website</h3>
+      <div class="big">£200 <small>one-off</small></div>
+      <ul class="tick">
+        <li>One-page site that looks good on any phone</li>
+        <li>Your services, prices, hours, photos and area</li>
+        <li>Tap-to-call, WhatsApp and directions buttons</li>
+        <li>Your own web address, registered in your name</li>
+        <li>Changes until you're happy before you pay</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Menu</h3>
+      <div class="big">£75 <small>one-off</small></div>
+      <ul class="tick">
+        <li>Designed menu, print-ready (A4, A3 or folded)</li>
+        <li>Online menu that opens on any phone</li>
+        <li>QR code for tables, counter and window</li>
+        <li>Price changes free for the first 3 months</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Promo pack</h3>
+      <div class="big">£50 <small>per pack</small></div>
+      <ul class="tick">
+        <li>One flyer or poster, ready to print</li>
+        <li>Four social media posts to match</li>
+        <li>Your logo, colours and offer, written for you</li>
+        <li>Great for openings, deals and events</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Care plan</h3>
+      <div class="big">£25 <small>a month</small></div>
+      <ul class="tick">
+        <li>Website hosting, security and web address renewed</li>
+        <li>Small updates to your site or menu whenever you need</li>
+        <li>Your Google Business Profile kept up to date</li>
+        <li>Polite replies to your Google reviews</li>
+        <li>Monthly rolling, cancel any time with 30 days' notice</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note" style="margin-top:20px">Printing isn't included, but I can recommend a local printer or order it for you at cost.</p>
+</div></section>
+
+<div class="promise"><div class="wrap">
+  <h2>See it first. If you don't like it, you don't pay.</h2>
+  <a class="btn" href="#contact">Get your free preview</a>
+</div></div>
+
+<section id="faq"><div class="wrap two">
+  <div>
+    <h2>Who's behind it</h2>
+    <p>I'm Marley, and I live in Immingham. A lot of good local businesses are hard to find online, or have an old Google link that no longer works. I make simple websites, clear menus and eye-catching promo that help people find you, choose you and come back.</p>
+    <p>You deal with me directly, from first look to going live.</p>
+  </div>
+  <div>
+    <h2>Questions</h2>
+    <details><summary>Why make it before I've asked?</summary><p>It's easier to decide when you can see the real thing. If it's not right for you, I'd rather know before you spend anything.</p></details>
+    <details><summary>Do I own the website?</summary><p>Yes. The web address is registered in your name, and if you ever leave the care plan I'll hand over the site files.</p></details>
+    <details><summary>Do I have to take the care plan?</summary><p>No. You can pay the £200 and look after hosting yourself. Most people take it so they never have to think about it.</p></details>
+    <details><summary>Can I change things later?</summary><p>Yes. On the care plan, small changes to your site or menu, like new prices, hours or photos, are included. Just message me.</p></details>
+    <details><summary>Do you print menus and flyers?</summary><p>I design them and send print-ready files. I can recommend a local printer, or order the printing for you at cost.</p></details>
+    <details><summary>Is there a contract?</summary><p>The care plan is month to month. You can cancel with 30 days' notice, and there are no exit fees.</p></details>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap two">
+  <div>
+    <h2>Ask for your free preview</h2>
+    <p>Send me your business name and tell me what you need: a website, a menu or some promo. I'll have a preview ready within a few days. No obligation.</p>
+  </div>
+  <div class="card">
+    <dl>
+      <dt>Phone</dt><dd><a href="tel:+447359135752">07359 135752</a></dd>
+      <dt>Email</dt><dd><a href="mailto:hello@lincslocalweb.co.uk">hello@lincslocalweb.co.uk</a></dd>
+      <dt>Area</dt><dd>Immingham, Grimsby, Cleethorpes</dd>
+    </dl>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Websites, menus and promotional content. Lincs Local Web is the trading name of Marley Harris, sole trader, Immingham, North East Lincolnshire.</span>
+  <span>© 2026 Lincs Local Web</span>
+</div></footer>
+</body>
+</html>
